@@ -1,0 +1,15 @@
+Open the .net core solution in Visual studio 2019
+
+Build the solution
+
+Make sure all packages are restored
+
+in Orion.Web.Api
+ - in appsettings.json
+ - find the connectionstring "Server=localhost;Database=Orion;Trusted_Connection=True;"
+ - change it to your connectionstring but do not change the connectionstring's name or the database's name
+
+in Orion.DAL.EF
+ - in model/db/orioncontext.cs
+ - find the connectionstring "Server=localhost;Database=Orion;Trusted_Connection=True;"
+ - change it to your connectionstring but do not change the connectionstring's name or the database's name
