@@ -18,4 +18,4 @@ you should see the login screen
 
 try logging in
 
-you should see the spinner and the toaster telling you there is an err
+you should see the spinner and the toaster telling you there is an error
