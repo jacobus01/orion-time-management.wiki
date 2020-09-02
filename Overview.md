@@ -23,4 +23,7 @@ Features
 - Entity Framework Core
 - Repository and Unit of Work Pattern
 - Swagger
-- 
+- custom encryption (AES)
+- SOLID Principles
+
+Still Outstanding:
