@@ -16,11 +16,11 @@ in Orion.DAL.EF
 
 Open your package manager console
 Run: `update-database`
-
-[up.sql](https://github.com/jacobus01/orion-time-management/blob/master/wiki/up.sql)
 (migrations are already enabled)
 
 You should now have a Orion Database
 
 Run the following script on the database:
+
+[up.sql](https://github.com/jacobus01/orion-time-management/blob/master/wiki/up.sql)
 
