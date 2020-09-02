@@ -24,3 +24,6 @@ Run the following script on the database:
 
 [up.sql](https://github.com/jacobus01/orion-time-management/blob/master/wiki/up.sql)
 
+Now run the solution
+password is 123456
+email is in the up script
