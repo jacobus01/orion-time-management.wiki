@@ -15,6 +15,7 @@ in Orion.DAL.EF
  - change it to your connectionstring but do not change the connectionstring's name or the database's name
 
 Open your package manager console
+switch to project Orion.DAL.EF
 Run: `update-database`
 (migrations are already enabled)
 
