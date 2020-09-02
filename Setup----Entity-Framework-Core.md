@@ -13,3 +13,12 @@ in Orion.DAL.EF
  - in model/db/orioncontext.cs
  - find the connectionstring "Server=localhost;Database=Orion;Trusted_Connection=True;"
  - change it to your connectionstring but do not change the connectionstring's name or the database's name
+
+Open your package manager console
+Run: `update-database`
+(migrations are already enabled)
+
+You should now have a Orion Database
+
+Run the following script on the database:
+
