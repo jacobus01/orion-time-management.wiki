@@ -33,3 +33,5 @@ Still Outstanding:
 - unit tests and mocking angular as well as API
 - styling
 - signalR
+- async pattern
+- dto and dao 
