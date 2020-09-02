@@ -1,5 +1,3 @@
-# Setup Guide
-
 Orion time management consists of 2 repositories:
 * orion-time-management
 * [orion-time-management-ng](https://github.com/jacobus01/orion-time-management-ng)
