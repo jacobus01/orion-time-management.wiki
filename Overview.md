@@ -13,9 +13,9 @@ Features
   * smart tables
   * logging service
   * error reporting
-  * toastr
-  * spinner
-  * image uploader and viewer
+  * toastr service
+  * spinner service
+  * image uploader and viewer service
   * images stored and retrieved from Database
   * bootstrap modals
   * responsive design
@@ -27,3 +27,9 @@ Features
 - SOLID Principles
 
 Still Outstanding:
+- validation client and server side
+- state services for angular
+- exception handling
+- unit tests and mocking angular as well as API
+- styling
+- signalR
