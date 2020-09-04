@@ -35,11 +35,10 @@ Seed Data
 validation client and server side
 
 Still Outstanding:
-- validation client and server side
-- state services for angular
-- exception handling
-- unit tests and mocking angular as well as API
-- styling
-- signalR
-- async pattern
-- dto and dao 
+state services for angular
+unit tests and mocking angular as well as API
+signalR
+async pattern
+Redux Store pattern
+Hardening(caching, retries)
+Worker thread for Angular
