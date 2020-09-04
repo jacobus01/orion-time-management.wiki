@@ -3,6 +3,27 @@
 "The architecture should be independent of the frameworks"
     -Robert "Uncle Bob" C. Martin
 
+Many developers avoid applying these patterns for the reason that it is a laborious exercise and that the persistance layer rarely gets swapped out during the lifetime of a system.
+
+BUT IT DOES HAPPEN...
+
+But of even greater importance is the decoupling you achieve.
+
+Dependency Injection and Inversion of Control has become the standard by which you will be measured and for good reason.
+It allows for test driven development and mocking of data for which there are just countless benefits.
+
+In the Agile methodology the aim is to get ideas to your market/customers as soon as possible and to gauge the response. If the market does not like the idea then you can adapt quickly before major resources a put into the feature. This was not the case until recently and many projects has failed as a consequence.
+
+These days you can even use a NoSQL approach to speed up show casing and it is all thanks to dependency injection and inversion of control. Combined with generics and JSON objects development timelines have been greatly reduced.
+
+It only takes some time initially to setup the pattern and you will thank yourself greatly further along the development process.
+
+That being said, do not over engineer your patterns or use a pattern for the sake of it. Use it where you need to only.
+
+Also keep your code simple to read for other developers in your team. I can not stress this enough. Nothing is as frustrating as having to figure out what the hell a previous developer did if the code is not easy to follow. You think you might be very smart but in reality you are being selfish and nobody appreciates it. Six months older you will feel exactly the same way I promise you. You should write your code as if you are thinking of the guy who will one day take over from you.
+
+But let uncle Bob explain it to you: [Clean Code - Uncle Bob](https://www.youtube.com/watch?v=7EmboKQH8lM&list=PL5VuvCwewWmNJUD30MJw6h7twhPwYCs7x&index=20&t=5259s)
+
 There is quite a large amount of controversy regarding the implementation of the repository and unit of work patterns in the industry.
 
 Some arguments are that the repository should expose the unit of work as to inject only the repository that you need in a given class.
@@ -13,7 +34,7 @@ If however you can group your repositories in some logical way like when you are
 
 If you are implementing IQueryable on your entities however, then you are doing it wrong.
 
-### Entity Framework As an ORM and the Repository pattern
+## ### Entity Framework As an ORM and the Repository pattern
 
 
 
