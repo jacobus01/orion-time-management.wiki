@@ -44,3 +44,34 @@ try logging in
 you should see the spinner and the toaster telling you there is an error
 
 this is because we still need to start the .net core api
+
+# Entity Framework Core
+
+Open the .net core solution in Visual studio 2019
+
+Build the solution
+
+Make sure all packages are restored
+
+in Orion.Web.Api
+ - in appsettings.json
+ - find the connectionstring "Server=localhost;Database=Orion;Trusted_Connection=True;"
+ - change it to your connectionstring but do not change the connectionstring's name or the database's name
+
+in Orion.DAL.EF
+ - in model/db/orioncontext.cs
+ - find the connectionstring "Server=localhost;Database=Orion;Trusted_Connection=True;"
+ - change it to your connectionstring but do not change the connectionstring's name or the database's name
+
+Open your package manager console
+
+Switch to project Orion.DAL.EF
+
+Run: `update-database`
+(migrations are already enabled)
+
+You should now have a Orion Database
+
+Now run the solution
+password is 123456
+email is admin@admin.com
