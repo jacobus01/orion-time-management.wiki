@@ -13,6 +13,8 @@ If however you can group your repositories in some logical way like when you are
 
 If you are implementing IQueryable on your entities however, then you are doing it wrong.
 
+### Entity Framework As an ORM and the Repository pattern
+
 
 
 This particular implementation is what I've found to work really well.
