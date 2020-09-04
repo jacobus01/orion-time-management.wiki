@@ -27,6 +27,13 @@ Swagger
 custom encryption (AES)
 SOLID Principles
 
+In Progress:
+
+exception handling
+styling
+Seed Data
+validation client and server side
+
 Still Outstanding:
 - validation client and server side
 - state services for angular
