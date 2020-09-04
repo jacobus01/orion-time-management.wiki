@@ -48,3 +48,5 @@ Beware the circular reference when using Newtonsoft Json.
 An ORM will never beat stored procedures and it is not in your best interests to only ever use an ORM.
 
 ## NHibernate and ADO.NET As an ORM and the Repository pattern
+
+There is still much to be said in in favor of NHibernate and ADO.NET
