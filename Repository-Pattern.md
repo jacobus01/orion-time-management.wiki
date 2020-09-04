@@ -34,7 +34,7 @@ If however you can group your repositories in some logical way like when you are
 
 If you are implementing IQueryable on your entities however, then you are doing it wrong.
 
-## ### Entity Framework As an ORM and the Repository pattern
+## Entity Framework As an ORM and the Repository pattern
 
 Some would argue that Entity Framework is an implementation of the repository pattern and the unit of work pattern and they are not wrong. But they are not right either, As a quick and dirty this does apply and you can get pretty decent results using it as is.
 
@@ -46,3 +46,5 @@ Entity Framework can also be fussy around how certain types are mapped. If you h
 Beware the circular reference when using Newtonsoft Json.
 
 An ORM will never beat stored procedures and it is not in your best interests to only ever use an ORM.
+
+## NHibernate and ADO.NET As an ORM and the Repository pattern
