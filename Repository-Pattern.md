@@ -36,6 +36,13 @@ If you are implementing IQueryable on your entities however, then you are doing 
 
 ## ### Entity Framework As an ORM and the Repository pattern
 
+Some would argue that Entity Framework is an implementation of the repository pattern and the unit of work pattern and they are not wrong. But they are not right either, As a quick and dirty this does apply and you can get pretty decent results using it as is.
 
+Entity Framework/Core allows for migrations and seeding which is an absolute blessing if you've come from the days of ADO.NET.
+It is however still bulky and slow(er).
 
-This particular implementation is what I've found to work really well.
+Entity Framework can also be fussy around how certain types are mapped. If you have used DataAnnotations and Fluent mapping you will know that you sometimes get illogical exceptions.
+
+Beware the circular reference when using Newtonsoft Json.
+
+An ORM will never beat stored procedures and it is not in your best interests to only ever use an ORM.
