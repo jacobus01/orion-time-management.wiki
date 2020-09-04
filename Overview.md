@@ -17,6 +17,7 @@
     * images stored and retrieved from Database
     * bootstrap modals
     * responsive design
+    * smart dropdown
 * Autofac
 * Entity Framework Core
 * Repository and Unit of Work Pattern
